@@ -203,7 +203,7 @@ jobs:
           gem install fastlane
 
       - name: Import Code Signing Certificates
-        uses: apple-actions/import-codesign-certs@v2
+        uses: apple-actions/import-codesign-certs@v6
         if: secrets.IOS_CERTIFICATE_BASE64 != ''
         with:
           p12-file-base64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
